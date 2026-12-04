@@ -1,6 +1,6 @@
 # Hardened image for the example service. Build from the repo root: make docker
 # Base images are pinned by digest; Dependabot bumps them.
-FROM cgr.dev/chainguard/go:latest@sha256:d5eb532c64db43c555c9fbf644628aac2690dcbfd07ac8b2bae97a7c66d085fb AS builder
+FROM cgr.dev/chainguard/go:latest@sha256:a511fcd77dfae89e28cea07d9febda45a03bd3e762489e848d8a49fa6eaa8200 AS builder
 
 WORKDIR /workdir
 
